@@ -60,6 +60,7 @@ cd ~/dotfiles && sh install.sh
 - `git/allowed_signers` -> `~/.config/git/allowed_signers`
 - `config/gh/hosts.yml` -> `~/.config/gh/hosts.yml`
 - `config/codex/hooks.json` -> `~/.codex/hooks.json`
+- `config/hex/` -> `~/.config/hex` (Hex dictation transformations; run `/Applications/Hex.app/Contents/MacOS/hex commands init` after linking to write its typings)
 - `ssh/config` -> `~/.ssh/config`
 - `apps/sublime/User/MySFTP/servers/server.json` -> `~/Library/Application Support/Sublime Text/Packages/User/MySFTP/servers/server.json`
 - `agents/` -> `~/.agents`

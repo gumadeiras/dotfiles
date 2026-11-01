@@ -118,6 +118,8 @@ link_private_if_exists "$PRIVATE_DOTFILES_DIR/git/config.private" "$HOME/.config
 link_private_if_exists "$PRIVATE_DOTFILES_DIR/git/allowed_signers" "$HOME/.config/git/allowed_signers"
 link_private_if_exists "$PRIVATE_DOTFILES_DIR/config/gh/hosts.yml" "$HOME/.config/gh/hosts.yml"
 link_private_if_exists "$PRIVATE_DOTFILES_DIR/config/codex/hooks.json" "$HOME/.codex/hooks.json"
+# Hex writes its typings next to the config, so link the whole folder.
+link_private_if_exists "$PRIVATE_DOTFILES_DIR/config/hex" "$HOME/.config/hex"
 link_private_if_exists "$PRIVATE_DOTFILES_DIR/ssh/config" "$HOME/.ssh/config"
 link_private_if_exists "$PRIVATE_DOTFILES_DIR/apps/sublime/User/MySFTP/servers/server.json" "$HOME/Library/Application Support/Sublime Text/Packages/User/MySFTP/servers/server.json"
 link_private_if_exists "$PRIVATE_DOTFILES_DIR/agents" "$HOME/.agents"
