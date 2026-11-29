@@ -55,4 +55,4 @@
 	helper = !/opt/homebrew/bin/gh auth git-credential
 [user]
 	name = gumadeiras
-	email = gumadeiras@users.noreply.github.com
+	email = gumadeiras@gmail.com
